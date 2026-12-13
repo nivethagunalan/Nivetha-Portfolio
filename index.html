@@ -1,205 +1,741 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nivetha Portfolio</title>
+
+    <meta name="description" content="Nivetha Gunalan - Full Stack Developer and Generative AI enthusiast. Explore my projects, technical skills and portfolio.">
+
+    <title>Nivetha | Full Stack Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
     <!-- CSS -->
     <link rel="stylesheet" href="index.css">
 
-    <!-- Icons -->
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 
 <body>
 
 <!-- NAVBAR -->
-<header>
-    <a href="#" class="logo">Nivetha</a>
+<header class="header">
+    <a href="#home" class="logo">N<span>.</span></a>
 
-    <nav>
-        <a href="#">Home</a>
+    <nav class="navbar">
+        <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#education">Education</a>
         <a href="#projects">Projects</a>
         <a href="#contact">Contact</a>
     </nav>
+
+    <a href="mailto:nivethagunalan07@gmail.com" class="nav-contact">
+        Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i>
+    </a>
 </header>
 
-<!-- HOME -->
-<section class="home">
-    <div class="home-content">
-        <h1>Hi, it's <span>Nivetha</span></h1>
-        <h3>I'm a <span>Full Stack Developer</span></h3>
 
-        <p>
-            Computer Science graduate focused on Full Stack Development and Generative AI.
-            I build modern web applications and intelligent AI-powered solutions.
+<!-- HOME -->
+<section class="home" id="home">
+
+    <div class="home-content">
+
+        <div class="availability">
+            <span class="status-dot"></span>
+            Open to Opportunities
+        </div>
+
+        <p class="intro">HELLO, I'M NIVETHA</p>
+
+        <h1>
+            Building digital<br>
+            experiences with<br>
+            <span>code & creativity.</span>
+        </h1>
+
+        <h3>
+            Full Stack Developer
+            <span class="orange-text">|</span>
+            Gen AI Enthusiast
+        </h3>
+
+        <p class="home-description">
+            Computer Science graduate passionate about Full Stack
+            Development and Generative AI. I enjoy creating modern
+            web applications and exploring intelligent AI-powered
+            solutions.
         </p>
 
-        <div class="social-icons">
-            <a href="https://www.linkedin.com/in/nivethagunalan/" target="_blank">
-                <i class="fa-brands fa-linkedin"></i>
+        <div class="home-buttons">
+            <a href="#projects" class="primary-btn">
+                Explore My Work
+                <i class="fa-solid fa-arrow-right"></i>
             </a>
-            <a href="https://github.com/nivethagunalan" target="_blank">
-                <i class="fa-brands fa-github"></i>
+
+            <a href="mailto:nivethagunalan07@gmail.com" class="secondary-btn">
+                Get In Touch
             </a>
         </div>
 
-        <a href="mailto:nivethagunalan07@gmail.com" class="btn">Hire Me</a>
-    </div>
-</section>
+        <div class="social-icons">
+            <a href="https://www.linkedin.com/in/nivethagunalan/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </a>
 
-<!-- ABOUT -->
-<section id="about">
-    <h2>About Me</h2>
-    <p>
-        I am a Computer Science graduate with strong interest in Full Stack Development 
-        and Artificial Intelligence. I have built multiple AI-based applications including 
-        chatbots, voice-to-text systems, and an AI interview simulator.
-    </p>
-</section>
+            <a href="https://github.com/nivethagunalan" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+            </a>
 
-<!-- SKILLS -->
-<section id="skills">
-    <h2>Skills</h2>
+            <a href="mailto:nivethagunalan07@gmail.com" aria-label="Email">
+                <i class="fa-regular fa-envelope"></i>
+            </a>
+        </div>
 
-    <div class="skill-box">
-        <h3>Frontend</h3>
-        <div class="bar"><span style="width:90%">HTML / CSS</span></div>
-        <div class="bar"><span style="width:85%">JavaScript</span></div>
-        <div class="bar"><span style="width:80%">React</span></div>
     </div>
 
-    <div class="skill-box">
-        <h3>Backend</h3>
-        <div class="bar"><span style="width:85%">Python (Flask)</span></div>
-        <div class="bar"><span style="width:75%">Node.js</span></div>
-        <div class="bar"><span style="width:70%">MongoDB</span></div>
-    </div>
+    <div class="hero-visual">
 
-    <div class="skill-box">
-        <h3>Tools</h3>
-        <div class="bar"><span style="width:85%">Git & GitHub</span></div>
-        <div class="bar"><span style="width:80%">Vercel / Render</span></div>
-    </div>
+        <div class="hero-circle circle-one"></div>
+        <div class="hero-circle circle-two"></div>
 
-</section>
+        <div class="hero-card">
+            <div class="hero-card-top">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
 
-<!-- EDUCATION -->
-<section id="education">
-    <h2>Education</h2>
+            <div class="code-content">
+                <p><span class="code-pink">const</span> developer = {</p>
+                <p class="indent">name: <span class="code-orange">'Nivetha'</span>,</p>
+                <p class="indent">role: <span class="code-orange">'Full Stack Developer'</span>,</p>
+                <p class="indent">interests: [</p>
+                <p class="indent-two"><span class="code-pink">'Web Development'</span>,</p>
+                <p class="indent-two"><span class="code-pink">'Generative AI'</span></p>
+                <p class="indent">],</p>
+                <p class="indent">learning: <span class="code-orange">true</span></p>
+                <p>};</p>
+            </div>
 
-    <div class="edu-box">
-        <h3>Bachelor of Science in Computer Science</h3>
-
-        <p>
-            Graduated from Sindhi College of Arts & Science with a strong foundation 
-            in programming, databases, and web development.
-        </p>
-
-        <p>
-            Final Year Project: <strong>Voxify-Text</strong> – A voice-to-text AI system 
-            that converts speech into accurate text using AI models.
-        </p>
-
-        <p>
-            Completed a 1-month Full Stack Development Internship where I gained 
-            hands-on experience building real-world web applications.
-        </p>
-    </div>
-
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-    <h2>Projects</h2>
-
-    <div class="project-container">
-
-        <!-- MAIN PROJECT -->
-        <div class="project-card highlight">
-            <h3>EchoHire AI</h3>
-            <p>
-                A full-stack AI interview simulator with voice interaction, real-time feedback, 
-                and scoring system. Built using React and Flask with live deployment.
-            </p>
-
-            <div class="links">
-                <a href="https://echohire-frontend-three.vercel.app" target="_blank">Live</a>
-                <a href="https://github.com/nivethagunalan/EchoHire-Frontend" target="_blank">Frontend</a>
-                <a href="https://github.com/nivethagunalan/EchoHire-Backend" target="_blank">Backend</a>
+            <div class="hero-card-bottom">
+                <i class="fa-solid fa-code"></i>
+                <span>Turning ideas into applications.</span>
             </div>
         </div>
 
-        <div class="project-card">
-            <h3>Aura AI</h3>
-            <p>General-purpose AI chatbot capable of handling conversations using OpenAI APIs.</p>
+        <div class="floating-icon icon-one">
+            <i class="fa-brands fa-react"></i>
         </div>
 
-        <div class="project-card">
-            <h3>RoamAI</h3>
-            <p>AI-powered travel planner that generates personalized trip plans.</p>
+        <div class="floating-icon icon-two">
+            <i class="fa-solid fa-brain"></i>
         </div>
 
-        <div class="project-card">
-            <h3>NeuroCode AI</h3>
-            <p>AI coding assistant for generating, debugging, and explaining code.</p>
-        </div>
-
-        <div class="project-card">
-            <h3>ArtifyAI</h3>
-            <p>AI image generator that creates visuals from user prompts.</p>
-        </div>
-
-        <div class="project-card">
-            <h3>EchoInk</h3>
-            <p>Voice-to-text transcription system supporting multiple languages.</p>
-        </div>
-
-        <div class="project-card">
-            <h3>Voxify-Text</h3>
-            <p>Final year AI project focused on accurate speech-to-text conversion.</p>
+        <div class="floating-icon icon-three">
+            <i class="fa-brands fa-python"></i>
         </div>
 
     </div>
+
 </section>
 
+
+<!-- ABOUT -->
+<section id="about" class="section">
+
+    <div class="section-heading">
+        <p class="section-label">GET TO KNOW ME</p>
+        <h2>About <span>Me</span></h2>
+    </div>
+
+    <div class="about-container">
+
+        <div class="about-card">
+            <div class="about-icon">
+                <i class="fa-solid fa-laptop-code"></i>
+            </div>
+
+            <h3>A Developer Who Loves Creating</h3>
+
+            <p>
+                I am a Computer Science graduate with a strong interest
+                in Full Stack Development and Artificial Intelligence.
+                I enjoy understanding how applications work, from
+                designing user interfaces to connecting backend
+                services and databases.
+            </p>
+
+            <p>
+                Through academic and personal projects, I have explored
+                React, Flask, MongoDB, REST APIs and OpenAI API
+                integration. I am continuously learning and improving
+                my development skills by building practical applications.
+            </p>
+        </div>
+
+        <div class="about-highlights">
+
+            <div class="highlight-card">
+                <i class="fa-solid fa-code"></i>
+                <h3>Full Stack</h3>
+                <p>Web Application Development</p>
+            </div>
+
+            <div class="highlight-card">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <h3>Generative AI</h3>
+                <p>AI-Powered Applications</p>
+            </div>
+
+            <div class="highlight-card">
+                <i class="fa-solid fa-lightbulb"></i>
+                <h3>Continuous Learning</h3>
+                <p>Exploring New Technologies</p>
+            </div>
+
+            <div class="highlight-card">
+                <i class="fa-solid fa-database"></i>
+                <h3>Backend & Data</h3>
+                <p>APIs and Database Integration</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+
+    <div class="section-heading">
+        <p class="section-label">WHAT I WORK WITH</p>
+        <h2>Technical <span>Skills</span></h2>
+        <p class="section-subtitle">
+            Technologies and tools I have explored through learning
+            and project development.
+        </p>
+    </div>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <div class="skill-title">
+                <i class="fa-solid fa-palette"></i>
+                <h3>Frontend Development</h3>
+            </div>
+
+            <div class="skill-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>React.js</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-title">
+                <i class="fa-solid fa-server"></i>
+                <h3>Backend Development</h3>
+            </div>
+
+            <div class="skill-tags">
+                <span>Python</span>
+                <span>Flask</span>
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>REST APIs</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-title">
+                <i class="fa-solid fa-database"></i>
+                <h3>Database</h3>
+            </div>
+
+            <div class="skill-tags">
+                <span>MongoDB</span>
+                <span>MySQL</span>
+                <span>Database Design</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-title">
+                <i class="fa-solid fa-robot"></i>
+                <h3>AI & Generative AI</h3>
+            </div>
+
+            <div class="skill-tags">
+                <span>OpenAI APIs</span>
+                <span>Prompt Engineering</span>
+                <span>LLM Integration</span>
+            </div>
+        </div>
+
+        <div class="skill-card">
+            <div class="skill-title">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+                <h3>Tools & Deployment</h3>
+            </div>
+
+            <div class="skill-tags">
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>Postman</span>
+                <span>Vercel</span>
+                <span>Render</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION -->
+<section id="education" class="section">
+
+    <div class="section-heading">
+        <p class="section-label">MY JOURNEY</p>
+        <h2>Education & <span>Learning</span></h2>
+    </div>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <div class="timeline-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </div>
+
+            <div class="timeline-content">
+                <span class="timeline-date">2023 – 2026</span>
+
+                <h3>B.Sc Computer Science</h3>
+
+                <h4>Sindhi College of Arts & Science</h4>
+
+                <p>
+                    Graduated with a foundation in programming,
+                    computer science concepts, databases and
+                    application development.
+                </p>
+
+                <div class="timeline-tag">Undergraduate Degree</div>
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="timeline-icon">
+                <i class="fa-solid fa-certificate"></i>
+            </div>
+
+            <div class="timeline-content">
+                <span class="timeline-date">2026</span>
+
+                <h3>Full Stack Development with Generative AI</h3>
+
+                <h4>Greens Technologies</h4>
+
+                <p>
+                    Completed a 7-month intensive learning program
+                    covering Full Stack Development, React,
+                    Node.js, Flask, MongoDB, Python and
+                    Generative AI concepts.
+                </p>
+
+                <div class="timeline-tag">Professional Training</div>
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="timeline-icon">
+                <i class="fa-solid fa-briefcase"></i>
+            </div>
+
+            <div class="timeline-content">
+                <span class="timeline-date">June 2025</span>
+
+                <h3>Full Stack Development Internship</h3>
+
+                <h4>Cognisolve Automation Technologies</h4>
+
+                <p>
+                    Completed a one-month internship, gaining
+                    exposure to professional software development
+                    environments and development workflows.
+                </p>
+
+                <div class="timeline-tag">Internship</div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="final-project">
+        <i class="fa-solid fa-microphone-lines"></i>
+
+        <div>
+            <h3>Final Year Project — Voxify-Text</h3>
+            <p>
+                An AI-based speech-to-text application focused on
+                converting spoken language into text.
+            </p>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+
+    <div class="section-heading">
+        <p class="section-label">THINGS I'VE BUILT</p>
+        <h2>Featured <span>Projects</span></h2>
+        <p class="section-subtitle">
+            A collection of academic and personal projects
+            exploring web development and AI.
+        </p>
+    </div>
+
+    <div class="project-container">
+
+        <!-- ECHOHIRE -->
+        <div class="project-card featured-project">
+
+            <div class="project-top">
+                <div class="project-icon">
+                    <i class="fa-solid fa-comments"></i>
+                </div>
+
+                <span class="project-number">01</span>
+            </div>
+
+            <span class="project-category">AI + FULL STACK</span>
+
+            <h3>EchoHire AI</h3>
+
+            <p>
+                An AI-powered interview simulator offering
+                HR, technical and resume-based interview
+                practice with voice interaction, feedback
+                and performance scoring.
+            </p>
+
+            <div class="project-tech">
+                <span>React</span>
+                <span>Flask</span>
+                <span>MongoDB</span>
+                <span>OpenAI API</span>
+            </div>
+
+            <div class="project-links">
+                <a href="https://echohire-frontend-three.vercel.app"
+                   target="_blank" rel="noopener noreferrer">
+                    Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+
+                <a href="https://github.com/nivethagunalan/EchoHire-Frontend"
+                   target="_blank" rel="noopener noreferrer">
+                    Frontend <i class="fa-brands fa-github"></i>
+                </a>
+
+                <a href="https://github.com/nivethagunalan/EchoHire-Backend"
+                   target="_blank" rel="noopener noreferrer">
+                    Backend <i class="fa-brands fa-github"></i>
+                </a>
+            </div>
+
+        </div>
+
+
+        <!-- AURA -->
+        <div class="project-card">
+
+            <div class="project-top">
+                <div class="project-icon">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+                <span class="project-number">02</span>
+            </div>
+
+            <span class="project-category">GENERATIVE AI</span>
+
+            <h3>Aura AI</h3>
+
+            <p>
+                A general-purpose AI chatbot designed to
+                handle user conversations through
+                OpenAI API integration.
+            </p>
+
+            <div class="project-tech">
+                <span>React</span>
+                <span>Flask</span>
+                <span>OpenAI API</span>
+            </div>
+
+        </div>
+
+
+        <!-- ROAM -->
+        <div class="project-card">
+
+            <div class="project-top">
+                <div class="project-icon">
+                    <i class="fa-solid fa-plane"></i>
+                </div>
+                <span class="project-number">03</span>
+            </div>
+
+            <span class="project-category">AI APPLICATION</span>
+
+            <h3>Roam AI</h3>
+
+            <p>
+                An AI-powered travel planning application
+                designed to generate personalized
+                travel itineraries.
+            </p>
+
+            <div class="project-tech">
+                <span>React</span>
+                <span>Python</span>
+                <span>AI Integration</span>
+            </div>
+
+        </div>
+
+
+        <!-- NEUROCODE -->
+        <div class="project-card">
+
+            <div class="project-top">
+                <div class="project-icon">
+                    <i class="fa-solid fa-terminal"></i>
+                </div>
+                <span class="project-number">04</span>
+            </div>
+
+            <span class="project-category">AI DEVELOPMENT</span>
+
+            <h3>NeuroCode AI</h3>
+
+            <p>
+                An AI coding assistant designed to help
+                users generate, debug and understand
+                programming code.
+            </p>
+
+            <div class="project-tech">
+                <span>React</span>
+                <span>Python</span>
+                <span>AI Integration</span>
+            </div>
+
+        </div>
+
+
+        <!-- ARTIFY -->
+        <div class="project-card">
+
+            <div class="project-top">
+                <div class="project-icon">
+                    <i class="fa-solid fa-image"></i>
+                </div>
+                <span class="project-number">05</span>
+            </div>
+
+            <span class="project-category">GENERATIVE AI</span>
+
+            <h3>Artify AI</h3>
+
+            <p>
+                An AI image generation application
+                that transforms user prompts into
+                visual creations.
+            </p>
+
+            <div class="project-tech">
+                <span>React</span>
+                <span>Python</span>
+                <span>AI APIs</span>
+            </div>
+
+        </div>
+
+
+        <!-- ECHOINK -->
+        <div class="project-card">
+
+            <div class="project-top">
+                <div class="project-icon">
+                    <i class="fa-solid fa-microphone"></i>
+                </div>
+                <span class="project-number">06</span>
+            </div>
+
+            <span class="project-category">VOICE TECHNOLOGY</span>
+
+            <h3>EchoInk</h3>
+
+            <p>
+                A voice-to-text application designed
+                to convert spoken input into
+                written text.
+            </p>
+
+            <div class="project-tech">
+                <span>React</span>
+                <span>Flask</span>
+                <span>Speech Processing</span>
+            </div>
+
+        </div>
+
+
+        <!-- VOXIFY -->
+        <div class="project-card">
+
+            <div class="project-top">
+                <div class="project-icon">
+                    <i class="fa-solid fa-wave-square"></i>
+                </div>
+                <span class="project-number">07</span>
+            </div>
+
+            <span class="project-category">ACADEMIC PROJECT</span>
+
+            <h3>Voxify-Text</h3>
+
+            <p>
+                A final-year project focused on
+                speech recognition and converting
+                spoken language into text.
+            </p>
+
+            <div class="project-tech">
+                <span>Python</span>
+                <span>AI</span>
+                <span>Speech-to-Text</span>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
 <!-- CONTACT -->
-<section id="contact">
-    <h2>Contact Me</h2>
+<section id="contact" class="section">
+
+    <div class="section-heading">
+        <p class="section-label">LET'S CONNECT</p>
+        <h2>Get In <span>Touch</span></h2>
+
+        <p class="section-subtitle">
+            Have an opportunity or want to connect?
+            I'd love to hear from you.
+        </p>
+    </div>
 
     <div class="contact-container">
 
-        <div class="contact-card">
-            <i class="fa-solid fa-envelope"></i>
-            <p>Email</p>
-            <a href="mailto:nivethagunalan07@gmail.com">
-                nivethagunalan07@gmail.com
-            </a>
-        </div>
+        <a href="mailto:nivethagunalan07@gmail.com" class="contact-card">
 
-        <div class="contact-card">
-            <i class="fa-brands fa-linkedin"></i>
-            <p>LinkedIn</p>
-            <a href="https://www.linkedin.com/in/nivethagunalan/" target="_blank">
-                View Profile
-            </a>
-        </div>
+            <div class="contact-icon">
+                <i class="fa-regular fa-envelope"></i>
+            </div>
 
-        <div class="contact-card">
-            <i class="fa-brands fa-github"></i>
-            <p>GitHub</p>
-            <a href="https://github.com/nivethagunalan" target="_blank">
-                View Projects
-            </a>
-        </div>
+            <h3>Email</h3>
+
+            <p>Let's start a conversation</p>
+
+            <span>Send an Email <i class="fa-solid fa-arrow-right"></i></span>
+
+        </a>
+
+
+        <a href="https://www.linkedin.com/in/nivethagunalan/"
+           target="_blank" rel="noopener noreferrer"
+           class="contact-card">
+
+            <div class="contact-icon">
+                <i class="fa-brands fa-linkedin-in"></i>
+            </div>
+
+            <h3>LinkedIn</h3>
+
+            <p>Connect professionally</p>
+
+            <span>View Profile <i class="fa-solid fa-arrow-right"></i></span>
+
+        </a>
+
+
+        <a href="https://github.com/nivethagunalan"
+           target="_blank" rel="noopener noreferrer"
+           class="contact-card">
+
+            <div class="contact-icon">
+                <i class="fa-brands fa-github"></i>
+            </div>
+
+            <h3>GitHub</h3>
+
+            <p>Explore my repositories</p>
+
+            <span>View Projects <i class="fa-solid fa-arrow-right"></i></span>
+
+        </a>
 
     </div>
 
+    <div class="contact-message">
+        <p>Have a great idea? Let's build something meaningful.</p>
+
+        <a href="mailto:nivethagunalan07@gmail.com" class="primary-btn">
+            Say Hello <i class="fa-solid fa-paper-plane"></i>
+        </a>
+    </div>
+
 </section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <a href="#home" class="footer-logo">N<span>.</span></a>
+
+    <p>Designed & Developed with <span>♥</span> by Nivetha</p>
+
+    <p class="copyright">
+        © 2026 Nivetha Gunalan. All Rights Reserved.
+    </p>
+
+    <a href="#home" class="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+</footer>
 
 </body>
 </html>
